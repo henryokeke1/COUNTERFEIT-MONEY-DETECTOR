@@ -1,0 +1,6 @@
+{
+  "name": "Counterfeit Banknote Detector",
+  "description": "Professional tool for business owners featuring interactive security feature examiners, USD serial number decoders, manual UV/backlight simulators, employee SOP checklist guidelines, and server-side Gemini AI image analysis for bill verification.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
